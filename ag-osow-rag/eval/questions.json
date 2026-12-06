@@ -1,0 +1,43 @@
+{
+  "_note": "Hand-labeled retrieval test set. A question counts as answered at rank r when the r-th retrieved passage comes from the listed source and section (and, where given, contains the listed phrase). Routing questions check that the no-model assistant picks the right tool.",
+  "questions": [
+    {"question": "On what date did the team visit trucking companies in Bakersfield?", "source": "task4315_report.md", "section": "In-person interviews with trucking companies and related businesses in Bakersfield"},
+    {"question": "Which highways did Bakersfield truck operators name as their main corridors and trouble spots?", "source": "task4315_report.md", "section": "Findings"},
+    {"question": "Which sawmills were visited along US 101 for the logging interviews?", "source": "task4315_report.md", "section": "In-person interviews with truckers in the logging industry along US 101"},
+    {"question": "What are the peak months for logging truck transportation?", "source": "task4315_report.md", "section": "In-person interviews with truckers in the logging industry along US 101"},
+    {"question": "Which route receives the highest number of OS/OW permit requests every month?", "source": "task4315_report.md", "section": "Major routes for oversize/overweight vehicle permit requests"},
+    {"question": "In which months do permit requests for farm vehicles peak?", "source": "task4315_report.md", "section": "Major routes for oversize/overweight vehicle permit requests"},
+    {"question": "Which on-ramp had 53 permit requests in 2020?", "source": "task4315_report.md", "section": "Critical Ramps for Oversize/Overweight Farm Vehicles"},
+    {"question": "Which ramps showed higher permit frequencies in 2023 and 2024?", "source": "task4315_report.md", "section": "Critical Ramps for Oversize/Overweight Farm Vehicles"},
+    {"question": "How many stakeholders were interviewed in total and why only in person?", "source": "task4315_report.md", "section": "Data Collection Concluding Remarks"},
+    {"question": "What methodology was used to identify critical corridors and intermodal connectors?", "source": "task4315_report.md", "section": "Case Study: Identify, evaluate, and assess"},
+    {"question": "What occurrence score is assigned to every network component and why?", "source": "task4315_report.md", "section": "Occurrence (O)"},
+    {"question": "How is detectability scored for ramps versus bridges?", "source": "task4315_report.md", "section": "Detectability (D)"},
+    {"question": "What determines the severity score of a bridge failure?", "source": "task4315_report.md", "section": "Severity (S)"},
+    {"question": "How is the risk priority number calculated and used?", "source": "task4315_report.md", "section": "Calculation of Risk Priority Number"},
+    {"question": "Which highways had the highest ramp-based RPN distribution?", "source": "task4315_report.md", "section": "Risk Priority Numbers for On/off ramp Components"},
+    {"question": "How many poor-condition bridges are on farm truck routes in California?", "source": "task4315_report.md", "section": "Risk Priority Number (RPN) for Bridges"},
+    {"question": "Where did the bridge location data come from?", "source": "task4315_report.md", "section": "Risk Priority Number (RPN) for Bridges"},
+    {"question": "What does the study conclude about the heavy-vehicle agricultural network?", "source": "task4315_report.md", "section": "Case Study: Concluding Remarks"},
+    {"question": "What questions did the stakeholder survey ask about seasonality and haul weight?", "source": "task4315_report.md", "section": "Appendix B"},
+    {"question": "How does Iowa define its farm-to-market road system?", "source": "task4315_report.md", "section": "Introduction and Literature Review", "must_contain": "Iowa Code"},
+    {"question": "What share of Kansas agricultural freight moves by truck?", "source": "task4315_report.md", "section": "Introduction and Literature Review", "must_contain": "92%"},
+    {"question": "How much is highway freight demand in North Carolina expected to grow by 2050?", "source": "task4315_report.md", "section": "Introduction and Literature Review", "must_contain": "42%"},
+    {"question": "How do implements of husbandry damage flexible and rigid pavements?", "source": "task4315_report.md", "section": "Introduction and Literature Review", "must_contain": "Implements of Husbandry"},
+    {"question": "What index does Minnesota use to monitor freight route resilience?", "source": "task4315_report.md", "section": "Introduction and Literature Review", "must_contain": "TTTRI"},
+    {"question": "What is the purpose of the General Information sheet in the Excel tool?", "source": "framework_manual.md", "section": "General Information"},
+    {"question": "What do users enter in Step 1 and Step 2 of the Input sheet?", "source": "framework_manual.md", "section": "Input Sheet"},
+    {"question": "Which metrics can be used to measure route reliability?", "source": "framework_manual.md", "section": "Appendix"},
+    {"question": "Walk me through the practice example with the 2025 analysis year.", "source": "framework_manual.md", "section": "Practice Example"}
+  ],
+  "routing": [
+    {"question": "How many overweight permits were requested on I-5?", "tool": "permit_counts"},
+    {"question": "Which routes have the most permit requests?", "tool": "permit_counts"},
+    {"question": "How many oversize permit requests did SR-99 get?", "tool": "permit_counts"},
+    {"question": "Which bridge has the highest risk priority number?", "tool": "component_risk"},
+    {"question": "What is the most critical ramp?", "tool": "component_risk"},
+    {"question": "Which ramp had the most permit requests in 2020?", "tool": "search_documents"},
+    {"question": "Why are in-person interviews used instead of phone calls?", "tool": "search_documents"},
+    {"question": "How is severity scored?", "tool": "search_documents"}
+  ]
+}

@@ -1,0 +1,19 @@
+[project]
+name = "ag-osow-assistant"
+version = "0.1.0"
+description = "Question answering over Caltrans research on agricultural oversize/overweight truck movement, with retrieval and exact data tools"
+requires-python = ">=3.10"
+dependencies = ["pypdf>=4.0", "openpyxl>=3.1"]
+
+[project.scripts]
+ag-osow = "ag_osow_rag.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

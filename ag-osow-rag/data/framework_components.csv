@@ -1,0 +1,11 @@
+component_id,name,type,county,corridor,year_built,current_year,condition,ag_truck_volume,permit_requests
+1,Rohnert Park Expressway E/B On Ramp US-101S,Ramp,Sonoma,US-101,,,,108,13
+2,Burnett Rd (North) E/B On Ramp SR-99S,Ramp,Tulare,SR-99,,,,421,5
+3,CO Rd 33 W/B On Ramp I-5S,Ramp,Glenn,I-5,,,,917,5
+4,Mathews Rd E/B On Ramp I-5S,Ramp,San Joaquin,I-5,,,,420,4
+5,Oasis Rd W/B On Ramp I-5N,Ramp,Shasta,I-5,,,,223,4
+6,Bridge ID 1209,Bridge,Los Angeles,I-5,1931,2025,Poor,814,
+7,Bridge ID 1245,Bridge,San Bernardino,I-15,1964,2025,Poor,744,
+8,Bridge ID 779,Bridge,Stanislaus,SR-99,1963,2025,Poor,640,
+9,Bridge ID 1042,Bridge,Kern,I-5,1969,2025,Poor,659,
+10,Bridge ID 321,Bridge,Yolo,I-5,1968,2025,Poor,629,
